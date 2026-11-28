@@ -10,7 +10,7 @@ title: Home
 
 ## Book Notes
 
-- [현명한 투자자](./intelligent-investor.html)
+- [현명한 투자자](./intelligent_investor.html)
 
 ## Valuation
 
